@@ -1,0 +1,109 @@
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ========== BACKGROUND ========== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ========== CARD CONTAINER ========== */
+.container {
+  background: #ffffff;
+  width: 360px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== HEADINGS ========== */
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ========== INPUTS ========== */
+.container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.container input:focus {
+  border-color: #667eea;
+}
+
+/* ========== BUTTON ========== */
+.container button {
+  width: 100%;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.container button:hover {
+  background: #5a67d8;
+}
+
+/* ========== LINKS ========== */
+.container a {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #667eea;
+  font-size: 14px;
+}
+
+/* ========== DASHBOARD ========== */
+.dashboard {
+  background: #ffffff;
+  width: 500px;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.dashboard h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.dashboard input {
+  width: 70%;
+  padding: 8px;
+}
+
+.dashboard button {
+  padding: 8px 12px;
+}
+
+.dashboard ul {
+  margin-top: 20px;
+}
+
+.dashboard li {
+  list-style: none;
+  padding: 8px;
+  background: #f1f1f1;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
